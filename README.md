@@ -10,15 +10,17 @@ are original.
 
 ## What's here
 
-- `index.html` — v1: the whole site in one self-contained file. This is the
-  current approved version. No build step, no dependencies, no web fonts.
-- `notes/` — Phase A (15 Dec 2026): one Markdown note per page, the source
-  of truth for v2. Edit these, not the HTML.
+- `index.html` — the live site: one self-contained file, generated from
+  `notes/` by `build.py`. Promoted from the approved preview on
+  15 December 2026, replacing the hand-built v1. No dependencies, no web
+  fonts.
+- `notes/` — one Markdown note per page, the source of truth. Edit these,
+  not the HTML.
 - `build.py` — tiny generator (Python stdlib only, no installs). Reads
   `notes/`, builds only `status: public` notes, computes backlinks, and
   writes one self-contained HTML file.
-- `preview.html` — generated output, for approval beside v1. It does not
-  replace `index.html` until Steven says so.
+- `preview.html` — generated output for approval before promotion. It does
+  not replace `index.html` until Steven says so.
 
 ## Editing a page
 
@@ -58,7 +60,8 @@ python3 build.py            # writes preview.html
 Open `preview.html` beside `index.html` and compare. The generator fails
 loudly if a wikilink points at a missing or non-public page.
 
-To promote an approved preview to the live file:
+The workflow: edit notes → build preview → Steven approves → build the
+live file. To promote an approved preview:
 
 ```sh
 python3 build.py index.html
