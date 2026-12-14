@@ -1,6 +1,6 @@
 # Steven Lees — personal wiki
 
-A personal wiki for Steven Lees, founder of LAB AI & TECH SOLUTIONS, Darwin NT.
+A personal wiki for Steven Lees, founder of LAB AI & TECH SOLUTIONS.
 Portfolio, journal and knowledge base in one interlinked notebook: projects,
 research notes, a dated journal and a searchable index.
 
@@ -74,3 +74,6 @@ ecosystem one) · journal · index
 
 Every page links wiki-style inside sentences and carries an "incoming:"
 backlinks line. Solid underline is an internal page, dotted is external.
+
+The generated site follows your system light/dark setting, with a quiet
+`dark` / `light` toggle in the footer; your choice is remembered.

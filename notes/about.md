@@ -1,17 +1,17 @@
 ---
 slug: about
 title: about
-heading: Steven Lees, Darwin.
+heading: Steven Lees.
 section: top
 order: 3
-summary: Steven Lees, Darwin NT, founder of LAB AI & TECH SOLUTIONS.
+summary: Steven Lees, founder of LAB AI & TECH SOLUTIONS.
 tags: [about, lab]
 created: 2026-12-14
-modified: 2026-12-14
+modified: 2026-12-15
 status: public
 sources: []
 ---
-Steven Lees lives in Darwin, Northern Territory. He founded LAB AI & TECH SOLUTIONS.
+Steven Lees founded LAB AI & TECH SOLUTIONS.
 
 He is coming back into public after time off to heal — posting again, building in the open. Practical AI only.
 
