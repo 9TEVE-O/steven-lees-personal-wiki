@@ -36,7 +36,7 @@ order: 1                 # position within its section / top nav
 summary: One line.
 tags: [projects, books]
 created: 2026-12-13
-modified: 2026-12-13     # shown as the caption date
+modified: 2026-12-13     # record only, not displayed
 status: public           # draft notes never build
 sources: []
 ---
@@ -79,4 +79,7 @@ Every page links wiki-style inside sentences and carries an "incoming:"
 backlinks line. Solid underline is an internal page, dotted is external.
 
 The generated site follows your system light/dark setting, with a quiet
-`dark` / `light` toggle in the footer; your choice is remembered.
+`dark` / `light` toggle in the footer; your choice is remembered. The
+footer shows the current date in Adelaide time and rolls over at Adelaide
+midnight — no clock, and no build dates on pages. Journal entry dates are
+content and stay.
