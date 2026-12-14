@@ -1,0 +1,8 @@
+# GitHub Pages publishes index.html only.
+# Source notes, the generator, the preview and the README stay in the
+# private repository and are excluded from the published site.
+exclude:
+  - notes
+  - build.py
+  - preview.html
+  - README.md
