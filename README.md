@@ -10,9 +10,61 @@ are original.
 
 ## What's here
 
-- `index.html` — the whole site in one self-contained file. No build step,
-  no dependencies, no web fonts. Open it in a browser, or serve it from any
-  static host (GitHub Pages works as-is).
+- `index.html` — v1: the whole site in one self-contained file. This is the
+  current approved version. No build step, no dependencies, no web fonts.
+- `notes/` — Phase A (15 Dec 2026): one Markdown note per page, the source
+  of truth for v2. Edit these, not the HTML.
+- `build.py` — tiny generator (Python stdlib only, no installs). Reads
+  `notes/`, builds only `status: public` notes, computes backlinks, and
+  writes one self-contained HTML file.
+- `preview.html` — generated output, for approval beside v1. It does not
+  replace `index.html` until Steven says so.
+
+## Editing a page
+
+Each note has front matter, then Markdown body text:
+
+```markdown
+---
+slug: books
+title: books
+heading: Nothing before its time.
+section: projects        # top | projects | research | none (home)
+order: 1                 # position within its section / top nav
+summary: One line.
+tags: [projects, books]
+created: 2026-12-13
+modified: 2026-12-13     # shown as the caption date
+status: public           # draft notes never build
+sources: []
+---
+Body text. Link to another page with [[slug|link text]].
+Lines starting with "> " render as a plain list of lines.
+```
+
+Journal entries live at the end of `notes/journal.md` under `## entries`,
+one per line: `- YYYY-MM-DD | page-slug | entry text`, newest first.
+
+A new page needs a note with a fresh slug and a section; it appears in the
+tree nav and index automatically. Hero line art is per page in `build.py`
+(`HEROES`); a page without an entry gets a plain circle until art is added.
+
+## Building and approving
+
+```sh
+python3 build.py            # writes preview.html
+```
+
+Open `preview.html` beside `index.html` and compare. The generator fails
+loudly if a wikilink points at a missing or non-public page.
+
+To promote an approved preview to the live file:
+
+```sh
+python3 build.py index.html
+```
+
+Nothing publishes without Steven approving the exact text.
 
 ## Pages
 
