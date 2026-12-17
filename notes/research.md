@@ -17,4 +17,4 @@ How the work is run, written down so it can be checked.
 > [[decision-list|decision list]] — open calls, one place
 > [[ecosystem-one|ecosystem one]] — several agents, one workspace
 
-It started from the [[journal|journal]] entry of 14 December 2026. The [[projects|projects]] are what it produces.
+It started on 14 December 2026. The [[projects|projects]] are what it produces.

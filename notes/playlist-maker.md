@@ -13,6 +13,6 @@ sources: []
 ---
 A tool built from Steven's own Spotify library. DJ sets are curated conversationally, track by track.
 
-One set runs sunset to sunrise: an opener at dusk, house into techno after dark. The [[journal|journal]] has the date it was built.
+One set runs sunset to sunrise: an opener at dusk, house into techno after dark.
 
 Music is the other half of the [[projects|projects]] list — the part that was there before the AI work.

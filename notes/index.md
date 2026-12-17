@@ -13,4 +13,4 @@ sources: []
 ---
 Every page in the notebook, in one tree. Type to filter it.
 
-Start at [[home|home]] if you would rather read than search. The [[journal|journal]] is the same material in date order.
+Start at [[home|home]] if you would rather read than search.

@@ -15,4 +15,4 @@ A one-page morning paper, made fresh each day from the calendar, the inbox and t
 
 Alongside it, a daily AI journal written from the day's newsletters — read in full, written plainly.
 
-[[meet-boonie|Boonie]] helps put both together before 6am. Entries land in the [[journal|journal]]. One of the quieter [[projects|projects]], and the most regular.
+One of the quieter [[projects|projects]], and the most regular.
