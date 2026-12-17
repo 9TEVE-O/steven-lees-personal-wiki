@@ -3,7 +3,7 @@ slug: meet-boonie
 title: meet boonie
 heading: Boonie, the agent.
 section: projects
-order: 5
+order: 7
 summary: Boonie, his personal AI agent; nothing goes live without exact-text approval.
 tags: [projects, agent]
 created: 2026-12-14

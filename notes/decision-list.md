@@ -3,7 +3,7 @@ slug: decision-list
 title: decision list
 heading: Called, or parked.
 section: research
-order: 1
+order: 2
 summary: Open calls in one place; called or parked.
 tags: [research, practices]
 created: 2026-12-14

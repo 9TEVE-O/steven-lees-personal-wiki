@@ -3,11 +3,11 @@ slug: good-ai-practices
 title: good ai practices
 heading: Check before claiming.
 section: research
-order: 0
+order: 1
 summary: Decision list, canonical records, feedback ledgers, check before claiming.
 tags: [research, practices]
 created: 2026-12-14
-modified: 2026-12-15
+modified: 2026-12-18
 status: public
 sources: []
 ---
@@ -19,4 +19,4 @@ Approvals are closed in the same turn they are given. A short yes means yes to t
 
 When feedback piles up, it goes into a ledger in Steven's words and gets marked fixed, unverified, still open or superseded. Deeper, not bigger.
 
-The [[books|books]] are why the canonical record matters. This is the core of the [[research|research]].
+The [[books|books]] are why the canonical record matters. The method underneath is [[evidence-before-authority|evidence before authority]], and [[claim-ledger|claim ledger]] is one place it becomes concrete. This is the core of the [[research|research]].

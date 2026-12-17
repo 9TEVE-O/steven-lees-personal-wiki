@@ -3,7 +3,7 @@ slug: daily-lees
 title: daily lees
 heading: A paper before 6am.
 section: projects
-order: 4
+order: 6
 summary: One-page morning paper and daily AI journal, made fresh before 6am.
 tags: [projects, journal]
 created: 2026-12-14

@@ -3,7 +3,7 @@ slug: playlist-maker
 title: playlist maker
 heading: Sets, curated by conversation.
 section: projects
-order: 3
+order: 5
 summary: DJ sets curated conversationally from his own Spotify library.
 tags: [projects, music]
 created: 2026-12-05
