@@ -158,7 +158,7 @@
     <div class="incoming" id="incoming"></div>
     <hr class="dotted">
     <footer>
-      <span>steven lees · <span id="today"></span></span>
+      <span>steven lees</span>
       <span><button id="theme-toggle" type="button" aria-label="Switch colour theme">dark</button> · <a href="#index" data-page="index">index</a></span>
     </footer>
   </div>
@@ -224,7 +224,7 @@ function journalHTML() {
   return '<div class="entries">' + JOURNAL.map(function (e) {
     return '<div class="entry">' + plate(e.plate) +
       '<div class="caption"><a href="#' + e.page + '" data-page="' + e.page + '">' + esc(e.text) + "</a>" +
-      '<span class="date">' + e.date + "</span></div></div>";
+      "</div></div>";
   }).join("") + "</div>";
 }
 
@@ -341,41 +341,6 @@ themeToggle.addEventListener("click", function () {
   paintThemeToggle();
 });
 paintThemeToggle();
-/* ---------------- today, Adelaide ---------------- */
-function adelaideParts(d) {
-  var parts = new Intl.DateTimeFormat("en-AU", {
-    timeZone: "Australia/Adelaide", hourCycle: "h23",
-    hour: "2-digit", minute: "2-digit", second: "2-digit"
-  }).formatToParts(d);
-  var out = {};
-  parts.forEach(function (part) { out[part.type] = parseInt(part.value, 10); });
-  return out;
-}
-function msToAdelaideMidnight(now) {
-  var t = adelaideParts(now);
-  var wallMs = ((t.hour % 24) * 3600 + t.minute * 60 + t.second) * 1000 + now.getMilliseconds();
-  var remaining = 86400000 - wallMs;
-  /* Refine across daylight-saving shifts so the timer lands on midnight. */
-  for (var i = 0; i < 3; i++) {
-    var cand = new Date(now.getTime() + remaining);
-    var c = adelaideParts(cand);
-    var candWall = ((c.hour % 24) * 3600 + c.minute * 60 + c.second) * 1000 + cand.getMilliseconds();
-    if (candWall === 0) break;
-    remaining += candWall <= 43200000 ? -candWall : 86400000 - candWall;
-  }
-  return remaining + 500;
-}
-function paintToday() {
-  var el = document.getElementById("today");
-  if (el) {
-    el.textContent = new Intl.DateTimeFormat("en-AU", {
-      timeZone: "Australia/Adelaide",
-      day: "numeric", month: "long", year: "numeric"
-    }).format(new Date()).toLowerCase();
-  }
-  setTimeout(paintToday, msToAdelaideMidnight(new Date()));
-}
-paintToday();
 </script>
 </body>
 </html>
