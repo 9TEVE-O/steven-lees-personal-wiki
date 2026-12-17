@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="dark light">
 <link rel="icon" href="data:,">
 <title>lees — a working notebook</title>
-<script>try{var th=localStorage.getItem("lees-theme");if(th!=="dark"&&th!=="light"){th=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}document.documentElement.setAttribute("data-theme",th);}catch(e){document.documentElement.setAttribute("data-theme",window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}</script>
+<script>try{var th=localStorage.getItem("lees-theme-dark-default");if(th!=="dark"&&th!=="light"){th="dark";}document.documentElement.setAttribute("data-theme",th);}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
 <style>
-  :root { --bg: #fff; --ink: #000; --placeholder: #777; color-scheme: light; }
-  html[data-theme="dark"] { --bg: #0d0d0d; --ink: #f0ede6; --placeholder: #9a968c; color-scheme: dark; }
+  :root { --bg: #0d0d0d; --ink: #f0ede6; --placeholder: #9a968c; color-scheme: dark; }
+  html[data-theme="light"] { --bg: #fff; --ink: #000; --placeholder: #777; color-scheme: light; }
   * { box-sizing: border-box; }
   html { scroll-behavior: auto; background: var(--bg); }
   body {
@@ -337,7 +337,7 @@ function paintThemeToggle() {
 themeToggle.addEventListener("click", function () {
   var next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
   document.documentElement.setAttribute("data-theme", next);
-  try { localStorage.setItem("lees-theme", next); } catch (e) {}
+  try { localStorage.setItem("lees-theme-dark-default", next); } catch (e) {}
   paintThemeToggle();
 });
 paintThemeToggle();
