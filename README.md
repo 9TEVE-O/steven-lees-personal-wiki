@@ -101,8 +101,6 @@ Operating detail lives in [**How it works**](docs/HOW_IT_WORKS.md). The front do
 
 ---
 
-<p align="center"><img src="assets/boonie-mark.svg" alt="Boonie" width="420"></p>
-
 <p align="center">
   <strong>steven lees</strong><br>
   <sub>LAB AI &amp; TECH SOLUTIONS · Built with Boonie, Steven's personal AI agent</sub>
