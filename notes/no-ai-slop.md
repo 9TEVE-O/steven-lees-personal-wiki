@@ -7,8 +7,8 @@ order: 6
 summary: I use AI a lot. I do not want it sounding finished when it is not.
 tags: [research, method, writing]
 created: 2026-12-19
-modified: 2026-12-19
-status: public
+modified: 2026-12-20
+status: draft
 sources: [personal wiki exact-text approvals 2026-12-18, repair-proof check draft 2026-12-19]
 ---
 I use AI a lot. That part is obvious.

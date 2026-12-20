@@ -3,6 +3,6 @@
   <rect width="1200" height="120" rx="18" fill="url(#bg)" stroke="#134e4a"/>
   <circle cx="36" cy="34" r="7" fill="#f87171"/><circle cx="62" cy="34" r="7" fill="#f5c451"/><circle cx="88" cy="34" r="7" fill="#2dd4bf"/>
   <text x="36" y="82" font-family="ui-monospace,Menlo,monospace" font-size="25" fill="#a7f3d0">steven@lab:~$ wiki status</text>
-  <text x="430" y="82" font-family="ui-monospace,Menlo,monospace" font-size="25" fill="#f8fafc">→ live &amp; operating · 18 pages · gate: steven</text>
+  <text x="430" y="82" font-family="ui-monospace,Menlo,monospace" font-size="25" fill="#f8fafc">→ live &amp; operating · 17 pages · gate: steven</text>
   <rect x="1140" y="58" width="14" height="30" fill="#2dd4bf"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
 </svg>

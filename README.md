@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img alt="18 public pages" src="https://img.shields.io/badge/public_pages-18-0f766e?style=for-the-badge">
+  <img alt="17 public pages" src="https://img.shields.io/badge/public_pages-17-0f766e?style=for-the-badge">
   <img alt="Live and operating" src="https://img.shields.io/badge/status-live_%26_operating-111827?style=for-the-badge">
   <img alt="Exact approval" src="https://img.shields.io/badge/publishing-exact_approval_only-f5c451?style=for-the-badge&labelColor=111827">
 </p>
@@ -39,7 +39,6 @@ Not a blog. Not a portfolio pretending everything is finished. A set of small, l
 | The room | [**Walk-in Space**](https://9teve-o.github.io/steven-lees-personal-wiki/#walk-in-space) — the LAB website as a hall you look around |
 | The work | [**Projects**](https://9teve-o.github.io/steven-lees-personal-wiki/#projects) — systems, small tools and slower creative pieces |
 | The method | [**Evidence before authority**](https://9teve-o.github.io/steven-lees-personal-wiki/#evidence-before-authority) — claims keep their source |
-| The writing rule | [**No ai slop**](https://9teve-o.github.io/steven-lees-personal-wiki/#no-ai-slop) — plain words, checked claims |
 | The books | [**Books**](https://9teve-o.github.io/steven-lees-personal-wiki/#books) — titles and status, none called finished early |
 | Everything | [**Index**](https://9teve-o.github.io/steven-lees-personal-wiki/#index) — the whole notebook, mapped |
 
@@ -71,17 +70,17 @@ Humans and agents work on the same record. They do not hold the same authority.
 
 ## The notebook today
 
-**18 public pages.** Dark by default. Clean, fast and operating.
+**17 public pages.** Dark by default. Clean, fast and operating.
 
 **Projects** — walk-in space · books · claim ledger · safe intake · personal ai os · small tools · still wild garden · not again · playlist maker · writing
 
 <p align="center"><img src="assets/books-shelf.svg" alt="Nine books, none of them finished yet" width="100%"></p>
 
-**Research** — evidence before authority · ecosystem one · no ai slop
+**Research** — evidence before authority · ecosystem one
 
 **Notebook** — home · about · projects · research · index
 
-<p align="center"><img src="assets/page-constellation.svg" alt="Constellation of the 18 wiki pages" width="100%"></p>
+<p align="center"><img src="assets/page-constellation.svg" alt="Constellation of the 17 wiki pages" width="100%"></p>
 
 Every page links inside sentences and carries an **incoming:** line, so a reader can follow the work instead of taking one page on trust.
 

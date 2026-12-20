@@ -15,6 +15,5 @@ How the work is run, written down so it can be checked.
 
 > [[evidence-before-authority|evidence before authority]] — claims, boundaries, gates
 > [[ecosystem-one|ecosystem one]] — several agents, one workspace
-> [[no-ai-slop|no ai slop]] — I want to be able to check it
 
 The [[projects|projects]] are what it produces.
