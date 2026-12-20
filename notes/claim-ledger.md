@@ -19,4 +19,4 @@ It can also compare an original claim with a proposed version, read-only, so a c
 
 The deterministic foundation is implemented and tested. It does not claim automated verification, governance, autonomy or production readiness. A person still has to judge the evidence.
 
-This is [[evidence-before-authority|evidence before authority]] made concrete. The wider rules are in [[good-ai-practices|good ai practices]] and [[research|research]].
+This is [[evidence-before-authority|evidence before authority]] made concrete.

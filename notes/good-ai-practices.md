@@ -8,7 +8,7 @@ summary: Decision list, canonical records, feedback ledgers, check before claimi
 tags: [research, practices]
 created: 2026-12-14
 modified: 2026-12-18
-status: public
+status: draft
 sources: []
 ---
 One [[decision-list|decision list]], called or parked. One canonical record per live project.

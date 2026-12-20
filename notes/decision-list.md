@@ -8,7 +8,7 @@ summary: Open calls in one place; called or parked.
 tags: [research, practices]
 created: 2026-12-14
 modified: 2026-12-15
-status: public
+status: draft
 sources: []
 ---
 Open calls in one place, answered in one sitting. Parked means parked — not nagged, not forgotten.

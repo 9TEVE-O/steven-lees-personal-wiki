@@ -8,7 +8,7 @@ summary: A research method: five independent lanes, disagreement preserved, clai
 tags: [research, method, agents]
 created: 2026-12-18
 modified: 2026-12-18
-status: public
+status: draft
 sources: [personal wiki deep audit 2026-12-18]
 ---
 One confident voice can steer a whole answer. So the question gets split first.

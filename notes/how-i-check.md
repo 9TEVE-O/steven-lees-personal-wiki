@@ -8,7 +8,7 @@ summary: Three checking habits: read the whole file, source-verified only, live 
 tags: [research, method, checking]
 created: 2026-12-18
 modified: 2026-12-18
-status: public
+status: draft
 sources: [personal wiki deep audit 2026-12-18]
 ---
 A filename is inventory, not a finding. So the first habit is simple: read the whole file. Count from the source, not from a summary of it. Check who wrote it, and whether the same thing is sitting there three times under three names.

@@ -15,6 +15,6 @@ The point is not a bigger agent. The point is knowing who may act, what was appr
 
 Personal AI OS is the long-running attempt to give agents bounded authority instead of vibes and chat history: approvals before consequential steps, checkpoints that can be resumed, receipts for what happened, and recovery when something stops halfway.
 
-The status is kept exact. Pieces are implemented and tested locally. It is not deployed, and production use is held. A merge is not a deployment, and adopting a policy does not prove a host ever ran it. That checking has caught real faults: code was merged, then a later test found an expired approval could still cause a write, so that piece stays switched off.
+The status is kept exact. Pieces are implemented and tested locally. It is not deployed, and production use is held. A merge is not a deployment, and adopting a policy does not prove a host ever ran it.
 
 It is [[evidence-before-authority|evidence before authority]] as a system rather than a rule. [[claim-ledger|claim ledger]] registers the claims, [[safe-intake|safe intake]] guards the door, and [[ecosystem-one|ecosystem one]] is the team working inside those bounds.

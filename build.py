@@ -106,7 +106,7 @@ def main():
         "var PARENT = {};\n"
         "Object.keys(CHILDREN).forEach(function (p) { CHILDREN[p].forEach(function (c) { PARENT[c] = p; }); });\n"
         f"var JOURNAL = {json.dumps(journal, ensure_ascii=False)};\n"
-        f"var HEROES = {json.dumps(HEROES, ensure_ascii=False)};\n"
+        f"var HEROES = {json.dumps({slug: HEROES[slug] for slug in pages if slug in HEROES}, ensure_ascii=False)};\n"
         f"var PLATES = {json.dumps(PLATES, ensure_ascii=False)};\n"
         "function hero(id) { return HEROES[id] || '<svg viewBox=\"0 0 640 360\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" role=\"img\" aria-label=\"A circle\"><circle cx=\"320\" cy=\"180\" r=\"90\"/></svg>'; }\n"
         "function plate(n) { return PLATES[n % PLATES.length]; }\n"

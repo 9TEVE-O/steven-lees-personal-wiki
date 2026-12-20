@@ -27,4 +27,4 @@ A summary is not evidence. Status comes before context. When the evidence is mis
 
 This is an internal operating method, tested in bounded pieces. It is not a compliance claim, a production claim or external validation. Some patterns were adapted from outside references; the operating rules and implementation choices are the work here.
 
-[[claim-ledger|claim ledger]] gives claims an identity and a history. [[safe-intake|safe intake]] stops unreviewed material before AI access. The same rule runs through the [[books|books]], [[good-ai-practices|good ai practices]] and [[ecosystem-one|ecosystem one]].
+[[claim-ledger|claim ledger]] gives claims an identity and a history. [[safe-intake|safe intake]] stops unreviewed material before AI access. The same rule runs through the [[books|books]] and [[ecosystem-one|ecosystem one]].

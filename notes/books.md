@@ -29,7 +29,7 @@ WTF is the field record: a year of learning, building, getting things wrong and 
 
 The Question Beneath the Question is 100 prompts in ten parts. It stays in private author review, not released.
 
-The Independent Author's Publishing & Marketing Playbook is about taking a manuscript to an authorised edition without confusing editorial completion with rights, accessibility, delivery or release approval. The current candidate is canonical, commercial release is held, and its receipt records zero services fully qualified.
+The Independent Author's Publishing & Marketing Playbook is about taking a manuscript to an authorised edition without confusing editorial completion with rights, accessibility, delivery or release approval. Commercial release is held.
 
 The other titles stay as names for now. Nothing is published before its time.
 

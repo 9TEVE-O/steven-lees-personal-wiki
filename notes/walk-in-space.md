@@ -15,6 +15,6 @@ The LAB website as a 3D domed hall. Seven panels stand around you. You look arou
 
 Plain English on the panels. The engineering stays backstage, where it belongs. One panel opens Spatial Studio, a particle piece made to be stirred by touch.
 
-The current preview was rebuilt from a 38-item ledger of Steven's own feedback: fixed, unverified, still open or superseded, with nothing quietly dropped. It is waiting on his phone check. The live site stays as it is until he approves the exact result.
+The current preview is waiting on his phone check. The live site stays as it is until he approves the exact result.
 
 It is the public face of the [[projects|projects]] — one room instead of a menu. How it gets built, checked and handed over sits under [[ecosystem-one|ecosystem one]].
