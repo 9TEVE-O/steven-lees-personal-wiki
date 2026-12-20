@@ -1,85 +1,97 @@
+<p align="center">
+  <img src="assets/readme-hero.svg" alt="Steven Lees — personal wiki. A working notebook. Human gate. Agent hands." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://9teve-o.github.io/steven-lees-personal-wiki/"><strong>Open the live wiki →</strong></a>
+  ·
+  <a href="https://9teve-o.github.io/steven-lees-personal-wiki/#walk-in-space">The room</a>
+  ·
+  <a href="https://9teve-o.github.io/steven-lees-personal-wiki/#projects">Projects</a>
+  ·
+  <a href="https://9teve-o.github.io/steven-lees-personal-wiki/#research">Research</a>
+  ·
+  <a href="https://9teve-o.github.io/steven-lees-personal-wiki/#index">Index</a>
+</p>
+
+<p align="center">
+  <img alt="18 public pages" src="https://img.shields.io/badge/public_pages-18-0f766e?style=for-the-badge">
+  <img alt="Live and operating" src="https://img.shields.io/badge/status-live_%26_operating-111827?style=for-the-badge">
+  <img alt="Exact approval" src="https://img.shields.io/badge/publishing-exact_approval_only-f5c451?style=for-the-badge&labelColor=111827">
+</p>
+
 # Steven Lees — personal wiki
 
-A personal wiki for Steven Lees, founder of LAB AI & TECH SOLUTIONS.
-Portfolio, journal and knowledge base in one interlinked notebook: projects,
-research notes, a dated journal and a searchable index.
+A working notebook for Steven Lees, founder of **LAB AI & TECH SOLUTIONS**.
 
-Built by Boonie (Steven's personal AI agent) on 14 December 2026, inspired by
-the structure and mood of a site Steven likes. All code, words and line art
-are original.
+Not a blog. Not a portfolio pretending everything is finished. A set of small, linked pages about the work, the research and the writing — with drafts, holds and unfinished work labelled as what they are.
 
-## What's here
+> **I want to be able to check it.**
+>
+> A claim should trace back to the work. A draft stays a draft. Approval means approval of the exact thing shown.
 
-- `index.html` — the live site: one self-contained file, generated from
-  `notes/` by `build.py`. Promoted from the approved preview on
-  15 December 2026, replacing the hand-built v1. No dependencies, no web
-  fonts.
-- `notes/` — one Markdown note per page, the source of truth. Edit these,
-  not the HTML.
-- `build.py` — tiny generator (Python stdlib only, no installs). Reads
-  `notes/`, builds only `status: public` notes, computes backlinks, and
-  writes one self-contained HTML file.
-- `preview.html` — generated output for approval before promotion. It does
-  not replace `index.html` until Steven says so.
+## Start here
 
-## Editing a page
+| If you want… | Go to |
+| --- | --- |
+| The room | [**Walk-in Space**](https://9teve-o.github.io/steven-lees-personal-wiki/#walk-in-space) — the LAB website as a hall you look around |
+| The work | [**Projects**](https://9teve-o.github.io/steven-lees-personal-wiki/#projects) — systems, small tools and slower creative pieces |
+| The method | [**Evidence before authority**](https://9teve-o.github.io/steven-lees-personal-wiki/#evidence-before-authority) — claims keep their source |
+| The writing rule | [**No ai slop**](https://9teve-o.github.io/steven-lees-personal-wiki/#no-ai-slop) — plain words, checked claims |
+| The books | [**Books**](https://9teve-o.github.io/steven-lees-personal-wiki/#books) — titles and status, none called finished early |
+| Everything | [**Index**](https://9teve-o.github.io/steven-lees-personal-wiki/#index) — the whole notebook, mapped |
 
-Each note has front matter, then Markdown body text:
+## How it runs
 
-```markdown
+<p align="center">
+  <img src="assets/agent-system.svg" alt="Agent system map: notes, preview, Steven exact approval, live, verify" width="100%">
+</p>
+
+Humans and agents work on the same record. They do not hold the same authority.
+
+- **Steven is the gate.** Nothing publishes without approval of the exact version shown.
+- **Agents do the hands work.** Research, drafting, building, linking and checking.
+- **A summary is not approval.** A short yes binds to the last exact thing shown.
+- **Private stays private.** Draft material never reaches the public site.
+- **Live means checked.** Every publish is verified on the live site before it is called done.
+
+### Agent lanes
+
+| Lane | Job | Boundary |
+| --- | --- | --- |
+| 🧑 **Steven** | Direction, taste, exact approval | The gate |
+| 🌿 **Boonie** | Continuity, verification, building, wiki | Previews until Steven says go |
+| 🧭 **ChatGPT** | Coordination, shared playbooks | Context is not permission |
+| 🔬 **Claude** | Deep work on books and long documents | Holds stay held |
+| 🛰️ **Perplexity** | Research checks and registers | Claims labelled by evidence |
+| 🛠️ **Coding hands** | Bounded implementation tasks | A merge is not a deployment |
+
+## The notebook today
+
+**18 public pages.** Dark by default. Clean, fast and operating.
+
+**Projects** — walk-in space · books · claim ledger · safe intake · personal ai os · small tools · still wild garden · not again · playlist maker · writing
+
+**Research** — evidence before authority · ecosystem one · no ai slop
+
+**Notebook** — home · about · projects · research · index
+
+Every page links inside sentences and carries an **incoming:** line, so a reader can follow the work instead of taking one page on trust.
+
+## Ground rules
+
+- Plain English. No AI slop, jargon or slogan copy.
+- Drafts labelled as drafts. Holds stay held.
+- Private work is not named or linked without Steven's explicit call.
+- Other people's work is never presented as Steven's.
+- No public prices. LAB work is quoted directly.
+- Recover, retrieve, verify and reuse before rebuilding.
+
+Operating detail lives in [**How it works**](docs/HOW_IT_WORKS.md). The front door stays clean.
+
 ---
-slug: books
-title: books
-heading: Nothing before its time.
-section: projects        # top | projects | research | none (home)
-order: 1                 # position within its section / top nav
-summary: One line.
-tags: [projects, books]
-created: 2026-12-13
-modified: 2026-12-13     # record only, not displayed
-status: public           # draft notes never build
-sources: []
----
-Body text. Link to another page with [[slug|link text]].
-Lines starting with "> " render as a plain list of lines.
-```
 
-Journal entries live at the end of `notes/journal.md` under `## entries`,
-one per line: `- YYYY-MM-DD | page-slug | entry text`, newest first.
-
-A new page needs a note with a fresh slug and a section; it appears in the
-tree nav and index automatically. Hero line art is per page in `build.py`
-(`HEROES`); a page without an entry gets a plain circle until art is added.
-
-## Building and approving
-
-```sh
-python3 build.py            # writes preview.html
-```
-
-Open `preview.html` beside `index.html` and compare. The generator fails
-loudly if a wikilink points at a missing or non-public page.
-
-The workflow: edit notes → build preview → Steven approves → build the
-live file. To promote an approved preview:
-
-```sh
-python3 build.py index.html
-```
-
-Nothing publishes without Steven approving the exact text.
-
-## Pages
-
-home · about · projects (walk-in space, books, not again, playlist maker,
-daily lees, meet boonie) · research (good ai practices, decision list,
-ecosystem one) · journal · index
-
-Every page links wiki-style inside sentences and carries an "incoming:"
-backlinks line. Solid underline is an internal page, dotted is external.
-
-The generated site follows your system light/dark setting, with a quiet
-`dark` / `light` toggle in the footer; your choice is remembered. The
-footer shows the current date in Adelaide time and rolls over at Adelaide
-midnight — no clock, and no build dates on pages. Journal entry dates are
-content and stay.
+<p align="center">
+  <strong>steven lees</strong><br>
+  <sub>LAB AI &amp; TECH SOLUTIONS · Built with Boonie, Steven's personal AI agent</sub>
+</p>

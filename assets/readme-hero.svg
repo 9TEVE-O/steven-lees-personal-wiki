@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Steven Lees — personal wiki</title>
+  <desc id="desc">A dark futuristic banner with a domed hall, linked nodes and the words a working notebook.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050807"/>
+      <stop offset=".55" stop-color="#0b1715"/>
+      <stop offset="1" stop-color="#10131f"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset=".55" stop-color="#a7f3d0"/>
+      <stop offset="1" stop-color="#f5c451"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".42" r=".55">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#glow)"/>
+  <g fill="#a7f3d0">
+    <circle cx="90" cy="52" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="250" cy="38" r="1.6"><animate attributeName="opacity" values="1;.2;1" dur="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="430" cy="66" r="2.2"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+    <circle cx="590" cy="42" r="1.5"><animate attributeName="opacity" values=".8;.15;.8" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1120" cy="70" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1040" cy="118" r="1.6"><animate attributeName="opacity" values="1;.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="0" y="-3" width="1200" height="3" fill="#2dd4bf" opacity=".35">
+    <animate attributeName="y" values="-3;420;-3" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <g stroke="#ffffff" stroke-opacity=".07">
+    <path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200M0 350H1200"/>
+    <path d="M120 0V420M300 0V420M480 0V420M660 0V420M840 0V420M1020 0V420"/>
+  </g>
+  <g fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round">
+    <path d="M690 330a190 190 0 0 1 380 0"/>
+    <path d="M735 330a145 145 0 0 1 290 0" stroke-opacity=".65"/>
+    <path d="M785 330a95 95 0 0 1 190 0" stroke-opacity=".45"/>
+    <path d="M650 330h460"/>
+    <path d="M880 140v190M760 205l120-65 120 65M715 275l165-135 165 135" stroke-opacity=".55"/>
+  </g>
+  <g stroke="#a7f3d0" stroke-opacity=".55" stroke-width="1.5">
+    <path d="M690 330L790 190L880 140L970 190L1070 330M790 190h180M735 330l145-190 145 190"/>
+  </g>
+  <g fill="#0b1715" stroke="#2dd4bf" stroke-width="3">
+    <circle cx="690" cy="330" r="9"/><circle cx="790" cy="190" r="8"/><circle cx="880" cy="140" r="11"/>
+    <circle cx="970" cy="190" r="8"/><circle cx="1070" cy="330" r="9"/>
+  </g>
+  <circle cx="880" cy="330" r="24" fill="none" stroke="#f5c451" stroke-width="2" opacity=".7">
+    <animate attributeName="r" values="20;42" dur="2.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".75;0" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="880" cy="330" r="17" fill="#f5c451" filter="url(#soft)"/>
+  <circle cx="874" cy="325" r="3" fill="#111827"/><circle cx="887" cy="325" r="3" fill="#111827"/>
+  <path d="M873 336q7 6 14 0" fill="none" stroke="#111827" stroke-width="2.5" stroke-linecap="round"/>
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="64" y="92" fill="#2dd4bf" font-size="19" font-weight="700" letter-spacing="4">LAB AI &amp; TECH SOLUTIONS</text>
+    <text x="62" y="168" fill="#f8fafc" font-size="68" font-weight="800" letter-spacing="-2">Steven Lees</text>
+    <text x="64" y="222" fill="#d1fae5" font-size="34" font-weight="650">personal wiki</text>
+    <text x="64" y="272" fill="#cbd5e1" font-size="22">A working notebook. Human gate. Agent hands.</text>
+    <text x="64" y="306" fill="#94a3b8" font-size="18">Projects · research · writing · evidence</text>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" fill="#a7f3d0">
+    <rect x="64" y="338" width="188" height="34" rx="17" fill="#0f2a26" stroke="#2dd4bf" stroke-opacity=".55"/>
+    <text x="84" y="360">● 18 public pages</text>
+    <rect x="268" y="338" width="210" height="34" rx="17" fill="#0f2a26" stroke="#2dd4bf" stroke-opacity=".55"/>
+    <text x="288" y="360">exact approval only</text>
+  </g>
+<g>
+    <circle r="6" fill="#f5c451" filter="url(#soft)">
+      <animateMotion dur="7s" repeatCount="indefinite" path="M690 330 A190 190 0 0 1 1070 330 A190 190 0 0 1 690 330"/>
+    </circle>
+    <circle r="4" fill="#2dd4bf">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M735 330 A145 145 0 0 1 1025 330 A145 145 0 0 1 735 330"/>
+    </circle>
+  </g>
+</svg>
