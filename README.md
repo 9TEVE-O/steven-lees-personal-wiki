@@ -64,7 +64,6 @@ Humans and agents work on the same record. They do not hold the same authority.
 | Lane | Job | Boundary |
 | --- | --- | --- |
 | 🧑 **Steven** | Direction, taste, exact approval | The gate |
-| 🌿 **Boonie** | Continuity, verification, building, wiki | Previews until Steven says go |
 | 🧭 **ChatGPT** | Coordination, shared playbooks | Context is not permission |
 | 🔬 **Claude** | Deep work on books and long documents | Holds stay held |
 | 🛰️ **Perplexity** | Research checks and registers | Claims labelled by evidence |
@@ -103,5 +102,5 @@ Operating detail lives in [**How it works**](docs/HOW_IT_WORKS.md). The front do
 
 <p align="center">
   <strong>steven lees</strong><br>
-  <sub>LAB AI &amp; TECH SOLUTIONS · Built with Boonie, Steven's personal AI agent</sub>
+  <sub>LAB AI &amp; TECH SOLUTIONS</sub>
 </p>
