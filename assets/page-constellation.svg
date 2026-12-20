@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Constellation of 18 wiki pages">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050807"/><stop offset="1" stop-color="#111827"/></linearGradient></defs>
+<rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+<text x="48" y="52" font-family="ui-monospace,Menlo,monospace" font-size="16" letter-spacing="3" fill="#2dd4bf">18 PAGES · ONE NOTEBOOK</text>
+<line x1="990" y1="190" x2="857" y2="226" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="990" y2="190" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="857" y1="226" x2="899" y2="286" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="857" y2="226" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="899" y1="286" x2="736" y2="281" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="899" y2="286" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="736" y1="281" x2="668" y2="338" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="736" y2="281" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="668" y1="338" x2="553" y2="293" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="668" y2="338" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="553" y1="293" x2="405" y2="320" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="553" y2="293" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="405" y1="320" x2="391" y2="257" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="405" y2="320" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="391" y1="257" x2="234" y2="241" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="391" y2="257" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="234" y1="241" x2="327" y2="190" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="234" y2="241" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="327" y1="190" x2="234" y2="139" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="327" y2="190" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="234" y1="139" x2="391" y2="123" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="234" y2="139" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="391" y1="123" x2="405" y2="60" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="391" y2="123" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="405" y1="60" x2="553" y2="87" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="405" y2="60" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="553" y1="87" x2="668" y2="42" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="553" y2="87" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="668" y1="42" x2="736" y2="99" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="668" y2="42" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="736" y1="99" x2="899" y2="94" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="736" y2="99" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="899" y1="94" x2="857" y2="154" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="899" y2="94" stroke="#ffffff" stroke-opacity=".07"/>
+<line x1="857" y1="154" x2="990" y2="190" stroke="#2dd4bf" stroke-opacity=".28"/>
+<line x1="600" y1="190" x2="857" y2="154" stroke="#ffffff" stroke-opacity=".07"/>
+<circle cx="600" cy="190" r="34" fill="none" stroke="#f5c451" stroke-width="2"><animate attributeName="r" values="30;52" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="600" cy="190" r="20" fill="#f5c451"/><text x="600" y="197" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="800" fill="#111827">SL</text>
+<circle cx="990" cy="190" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="990" y="176" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">home</text>
+<circle cx="857" cy="226" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+<text x="857" y="212" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">about</text>
+<circle cx="899" cy="286" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite"/></circle>
+<text x="899" y="272" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">projects</text>
+<circle cx="736" cy="281" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="5s" repeatCount="indefinite"/></circle>
+<text x="736" y="267" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">research</text>
+<circle cx="668" cy="338" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="668" y="324" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">index</text>
+<circle cx="553" cy="293" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+<text x="553" y="279" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">walk-in space</text>
+<circle cx="405" cy="320" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite"/></circle>
+<text x="405" y="306" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">books</text>
+<circle cx="391" cy="257" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="5s" repeatCount="indefinite"/></circle>
+<text x="391" y="243" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">claim ledger</text>
+<circle cx="234" cy="241" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="234" y="227" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">safe intake</text>
+<circle cx="327" cy="190" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+<text x="327" y="176" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">personal ai os</text>
+<circle cx="234" cy="139" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite"/></circle>
+<text x="234" y="125" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">small tools</text>
+<circle cx="391" cy="123" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="5s" repeatCount="indefinite"/></circle>
+<text x="391" y="109" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">still wild garden</text>
+<circle cx="405" cy="60" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="405" y="46" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">not again</text>
+<circle cx="553" cy="87" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+<text x="553" y="73" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">playlist maker</text>
+<circle cx="668" cy="42" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="4s" repeatCount="indefinite"/></circle>
+<text x="668" y="28" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">writing</text>
+<circle cx="736" cy="99" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="5s" repeatCount="indefinite"/></circle>
+<text x="736" y="85" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">evidence</text>
+<circle cx="899" cy="94" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="2s" repeatCount="indefinite"/></circle>
+<text x="899" y="80" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">ecosystem one</text>
+<circle cx="857" cy="154" r="6" fill="#2dd4bf"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+<text x="857" y="140" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="15" fill="#e2e8f0">no ai slop</text>
+</svg>

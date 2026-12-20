@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="Animated wave divider">
+  <defs><linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".55" stop-color="#a7f3d0"/><stop offset="1" stop-color="#f5c451"/></linearGradient></defs>
+  <path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30" fill="none" stroke="url(#w)" stroke-width="3" stroke-dasharray="12 10">
+    <animate attributeName="stroke-dashoffset" values="44;0" dur="1.8s" repeatCount="indefinite"/>
+  </path>
+  <circle r="6" fill="#f5c451"><animateMotion dur="6s" repeatCount="indefinite" path="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30"/></circle>
+</svg>

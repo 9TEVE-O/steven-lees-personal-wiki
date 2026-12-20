@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="LAB AI and Tech Solutions prism">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050807"/><stop offset="1" stop-color="#111827"/></linearGradient>
+  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#f5c451"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <path d="M60 150 H430" stroke="#f8fafc" stroke-width="5" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" values="48;0" dur="1.4s" repeatCount="indefinite"/></path>
+  <path d="M520 55 L650 245 H390Z" fill="#2dd4bf" fill-opacity=".18" stroke="#2dd4bf" stroke-width="4"/>
+  <path d="M610 130 L1140 55 M625 155 L1140 150 M610 180 L1140 245" stroke="url(#beam)" stroke-width="5" stroke-dasharray="14 10"><animate attributeName="stroke-dashoffset" values="48;0" dur="1.4s" repeatCount="indefinite"/></path>
+  <text x="90" y="250" font-family="Inter,system-ui,sans-serif" font-size="34" font-weight="900" fill="#f8fafc">LAB AI &amp; TECH SOLUTIONS</text>
+  <text x="760" y="275" font-family="Inter,system-ui,sans-serif" font-size="24" fill="#a7f3d0">Make AI yours.</text>
+</svg>

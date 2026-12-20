@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="Boonie, Steven's personal AI agent">
+  <rect width="600" height="300" rx="24" fill="#071210"/>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="3s" repeatCount="indefinite"/>
+    <path d="M235 88 Q205 35 165 42 Q185 92 228 102Z" fill="#34d399"/>
+    <path d="M365 88 Q395 35 435 42 Q415 92 372 102Z" fill="#34d399"/>
+    <circle cx="300" cy="160" r="92" fill="#14b8a6"/>
+    <ellipse cx="300" cy="198" rx="52" ry="42" fill="#f5c451"/>
+    <circle cx="268" cy="145" r="8" fill="#052e2b"><animate attributeName="r" values="8;1.5;8" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="332" cy="145" r="8" fill="#052e2b"><animate attributeName="r" values="8;1.5;8" dur="4s" repeatCount="indefinite"/></circle>
+    <path d="M282 172 Q300 186 318 172" fill="none" stroke="#052e2b" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="300" y="282" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800" fill="#f8fafc">BOONIE 🌿 continuity · verification · hands</text>
+</svg>
