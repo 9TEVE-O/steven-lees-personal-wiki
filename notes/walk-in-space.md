@@ -15,6 +15,8 @@ The LAB website as a 3D domed hall. Seven panels stand around you. You look arou
 
 Plain English on the panels. The engineering stays backstage, where it belongs. One panel opens Spatial Studio, a particle piece made to be stirred by touch.
 
-The current preview is waiting on his phone check. The live site stays as it is until he approves the exact result.
+[Step into the room itself ↗](https://muse.ai/s/walk-in-space-v13-preview-xvxd73xg9qsxpkv/Z6FfHDVDNHZGvOQ2vx3nOWGX8AKgLKroz6898F_zqoE) — the modern room, seven panels around you.
+
+It is a preview, waiting on a phone check before it becomes the live site.
 
 It is the public face of the [[projects|projects]] — one room instead of a menu. How it gets built, checked and handed over sits under [[ecosystem-one|ecosystem one]].

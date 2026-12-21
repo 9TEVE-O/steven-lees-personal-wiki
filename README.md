@@ -39,7 +39,7 @@ Not a blog. Not a portfolio pretending everything is finished. A set of small, l
 | The room | [**Walk-in Space**](https://9teve-o.github.io/steven-lees-personal-wiki/#walk-in-space) — the LAB website as a hall you look around |
 | The work | [**Projects**](https://9teve-o.github.io/steven-lees-personal-wiki/#projects) — systems, small tools and slower creative pieces |
 | The method | [**Evidence before authority**](https://9teve-o.github.io/steven-lees-personal-wiki/#evidence-before-authority) — claims keep their source |
-| The books | [**Books**](https://9teve-o.github.io/steven-lees-personal-wiki/#books) — titles and status, none called finished early |
+| The books | [**Books**](https://9teve-o.github.io/steven-lees-personal-wiki/#books) — nine books |
 | Everything | [**Index**](https://9teve-o.github.io/steven-lees-personal-wiki/#index) — the whole notebook, mapped |
 
 <p align="center"><img src="assets/wave-divider.svg" alt="" width="100%"></p>
@@ -74,7 +74,7 @@ Humans and agents work on the same record. They do not hold the same authority.
 
 **Projects** — walk-in space · books · claim ledger · safe intake · personal ai os · small tools · still wild garden · not again · playlist maker · writing
 
-<p align="center"><img src="assets/books-shelf.svg" alt="Nine books, none of them finished yet" width="100%"></p>
+<p align="center"><img src="assets/books-shelf.svg" alt="Nine books" width="100%"></p>
 
 **Research** — evidence before authority · ecosystem one
 

@@ -23,7 +23,7 @@ Systems that check the work:
 The public face and the slow work:
 
 > [[walk-in-space|walk-in space]] — the LAB website as a domed hall; preview awaiting a phone check
-> [[books|books]] — written, in progress, on hold
+> [[books|books]] — nine books
 > [[still-wild-garden|still wild garden]] — a garden that keeps its own time
 > [[not-again|not again]] — an illustrated musical film series
 > [[playlist-maker|playlist maker]] — DJ sets from his own library
